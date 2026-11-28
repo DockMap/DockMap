@@ -2410,16 +2410,240 @@
     "images": [
       "Images/903_park_ave.png" 
     ]
+  },
+
+  {
+    "id": 176,
+    "building_name": "781 5th Ave, New York, NY 10022",
+    "main_address": "781 5th Ave, New York, NY 10022",
+    "service_entrance": "5 E 59th St, New York, NY 10022",
+    "avg_delivery_time": " 1-2 min (Package is taken by staff at the service entrance)",
+    "delivery_access":" Mon - Sun: 5:30am - 11pm",
+    "estimated_time_saved": 1,
+    "last_verified":"2026-11",
+    "images": [
+      "Images/781_5th_ave.png" 
+    ]
+  },
+
+  
+  {
+    "id": 177,
+    "building_name": "888 7th Ave, New York, NY 10106",
+    "main_address": "888 7th Ave, New York, NY 10106",
+    "service_entrance": "207 W 56th St, New York, NY 10106",
+    "avg_delivery_time": " 4-5 min ",
+    "delivery_access":" Mon - Fri: 7am - 6pm",
+    "estimated_time_saved": 1,
+    "last_verified":"2026-11",
+    "images": [
+      "Images/781_5th_ave.png" 
+    ]
+  },
+
+  {
+    "id": 178,
+    "building_name": "888 7th Ave, New York, NY 10106",
+    "main_address": "888 7th Ave, New York, NY 10106",
+    "service_entrance": "207 W 56th St, New York, NY 10106",
+    "avg_delivery_time": " 4-5 min ",
+    "delivery_access":" Mon - Fri: 7am - 6pm",
+    "estimated_time_saved": 1,
+    "instruction" : "Enter through the garage, then take your first right",
+    "last_verified" : "2026-11",
+    "images": [
+      "Images/888_7th_ave.png" 
+    ]
+  },
+
+  {
+    "id": 179,
+    "building_name": "1345 6th Ave, New York, NY 10105",
+    "main_address": "1345 6th Ave, New York, NY 10105",
+    "service_entrance": "120 W 54th St, New York, NY 10019",
+    "avg_delivery_time": " 1-2 min (Package is taken by staff at the service entrance)",
+    "delivery_access":" Mon - Fri: 7am - 6pm",
+    "estimated_time_saved": 1,
+    "instruction" : "The service entrance is at the bottom of the outdoor stairs marked “Messenger Center.”",
+    "last_verified":"2026-11",
+    "images": [
+      "Images/1345_6th_ave.png" 
+    ]
+  },
+
+  {
+    "id": 180,
+    "building_name": "1301 6th Ave, New York, NY 10019",
+    "main_address": "1301 6th Ave, New York, NY 10019",
+    "service_entrance": "124 W 53rd St, New York, NY 10019",
+    "avg_delivery_time": "4-5 min (You have to go upstairs)",
+    "delivery_access": " Mon - Fri: 7am - 6pm",
+    "id_required": true,
+    "estimated_time_saved": 2,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/1301_6th_ave.png" 
+    ]
+  },
+
+  {
+    "id": 181,
+    "building_name": "45 Rockefeller Plaza, New York, NY 10111",
+    "main_address": "45 Rockefeller Plaza, New York, NY 10111",
+    "service_entrance": "20 W 51st St, New York, NY 10020",
+    "avg_delivery_time": "4-5 min (You have to go upstairs)",
+    "delivery_access": "Mon - Fri: 7am - 6pm",
+    "id_required": true,
+    "estimated_time_saved": 2,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/45_rockefeller_plaza_ave.png" 
+    ]
+  },
+
+  {
+    "id": 182,
+    "building_name": "1136 5th Ave, New York, NY 10128",
+    "main_address": "1136 5th Ave, New York, NY 10128",
+    "service_entrance": "2 E 95th St, New York, NY 10128",
+    "avg_delivery_time": " 1-2 min (Package is taken by staff at the service entrance)",
+    "delivery_access": " Mon - Fri: 9am - 5pm",
+    "estimated_time_saved": 2,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/1136_5th_ave.png" 
+    ]
+  },
+
+  {
+    "id": 183,
+    "building_name": "927 5th Ave, New York, NY 10021",
+    "main_address": "927 5th Ave, New York, NY 10021",
+    "service_entrance": "3 E 74th St, New York, NY 10021",
+    "avg_delivery_time": " 1-2 min (Package is taken by staff at the service entrance)",
+    "delivery_access": " Mon - Sun: 8am - 9pm",
+    "estimated_time_saved": 1,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/927_5th_ave.png" 
+    ]
+  },
+
+  {
+    "id": 184,
+    "building_name": "920 5th Ave, New York, NY 10021",
+    "main_address": "920 5th Ave, New York, NY 10021",
+    "service_entrance": "4 E 73rd St, New York, NY 10021",
+    "avg_delivery_time": " 1-2 min (Package is taken by staff at the service entrance)",
+    "delivery_access": " Mon - Sun: 9am - 5pm",
+    "estimated_time_saved": 1,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/920_5th_ave.png" 
+    ]
+  },
+
+  {
+    "id": 185,
+    "building_name": "1100 Park Ave, New York, NY 10128",
+    "main_address": "1100 Park Ave, New York, NY 10128",
+    "service_entrance": "4 E 73rd St, New York, NY 10021",
+    "avg_delivery_time": " 1-2 min (Package is taken by staff at the service entrance)",
+    "delivery_access": " Mon - Sun: 9am - 5pm",
+    "estimated_time_saved": 1,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/920_5th_ave.png" 
+    ]
+  },
+
+  {
+    "id": 186,
+    "building_name": "150 Varick St, New York, NY 10013",
+    "main_address": "150 Varick St, New York, NY 10013",
+    "service_entrance": "231 Spring St, New York, NY 10013",
+    "avg_delivery_time": "4-5 min (You have to go upstairs)",
+    "delivery_access": " Mon - Fri: 8am - 6pm",
+    "estimated_time_saved": 1,
+    "instruction": "They have parking for delivery car",
+    "last_verified": "2026-11",
+    "images": [
+      "Images/150_varick_st.png" 
+    ]
+  },
+
+   {
+    "id": 187,
+    "building_name": "20 Hudson Yards, New York, NY 10001",
+    "main_address": "20 Hudson Yards, New York, NY 10001",
+    "service_entrance": "395 10th Ave, New York, NY 10001",
+    "avg_delivery_time": "4-5 min (You have to go upstairs)",
+    "delivery_access": " Mon - Fri: 8am - 6pm",
+    "estimated_time_saved": 1,
+    "id_required": true ,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/20_hudson_yards.png" 
+    ]
+  },
+
+  {
+    "id": 188,
+    "building_name": "10 Hudson Yards, New York, NY 10001",
+    "main_address": "10 Hudson Yards, New York, NY 10001",
+    "service_entrance": "365 10th Ave, New York, NY 10001",
+    "avg_delivery_time": "4-5 min (You have to go upstairs)",
+    "delivery_access": " Mon - Fri: 8am - 6pm",
+    "estimated_time_saved": 1,
+    "id_required": true ,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/10_hudson_yards.png" 
+    ]
+  },
+
+  {
+    "id": 189,
+    "building_name": "90 Park Ave, New York, NY 10016",
+    "main_address": "90 Park Ave, New York, NY 10016",
+    "service_entrance": "29 E 39th St, New York, NY 10016",
+    "avg_delivery_time": "4-5 min (You have to go upstairs)",
+    "delivery_access": " Mon - Fri: 7:30am - 6pm",
+    "estimated_time_saved": 1,
+    "id_required": true ,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/90_park_ave.png" 
+    ]
+  },
+
+  {
+    "id": 190,
+    "building_name": "300 E 40th St, New York, NY 10016",
+    "main_address": "300 E 40th St, New York, NY 10016",
+    "service_entrance": "301 E 39th St, New York, NY 10016",
+    "avg_delivery_time": "1-2 min (Package is taken by staff at the service entrance)",
+    "delivery_access": " 24/7 ",
+    "estimated_time_saved": 2,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/300_e_40th_st.png" 
+    ]
+  },
+
+  {
+    "id": 191,
+    "building_name": "35 Park Ave, New York, NY 10016",
+    "main_address": "35 Park Ave, New York, NY 10016",
+    "service_entrance": "104 E 36th St, New York, NY 10016",
+    "avg_delivery_time": "1-2 min (Package is taken by staff at the service entrance)",
+    "delivery_access": " Mon - Fri : 7am - 9pm ",
+    "estimated_time_saved": 1,
+    "last_verified": "2026-11",
+    "images": [
+      "Images/35_park_ave.png" 
+    ]
   }
-
-
-
-
-
-
-
-
-
 
 
 

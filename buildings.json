@@ -2731,7 +2731,7 @@
     ]
   },
 
-   {
+  {
     "id": 198,
     "building_name": "1370 6th Ave, New York, NY 10019",
     "main_address": "1370 6th Ave, New York, NY 10019",
@@ -2744,11 +2744,83 @@
     "images": [
       "Images/1370_6th_ave.png" 
     ]
+  },
+
+  {
+    "id": 199,
+    "building_name": "125 Park Ave, New York, NY 10017",
+    "main_address": "125 Park Ave, New York, NY 10017",
+    "service_entrance": "101 E 41st St, New York, NY 10017",
+    "avg_delivery_time": " 3-4 min",
+    "delivery_access": " Mon - Fri : 7am - 5pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/125_park_ave.png" 
+    ]
+  },
+
+  {
+    "id": 200,
+    "building_name": "380 Lexington Ave, New York, NY 10168",
+    "main_address": "380 Lexington Ave, New York, NY 10168",
+    "service_entrance": "115 E 41st St, New York, NY 10017",
+    "avg_delivery_time": " 3-4 min",
+    "delivery_access": " Mon - Fri : 7am - 5pm ",
+    "estimated_time_saved": 3,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/380_lex_ave.png" 
+    ]
+  },
+
+  
+  {
+    "id": 201,
+    "building_name": "122 E 42nd St, New York, NY 10168",
+    "main_address": "122 E 42nd St, New York, NY 10168",
+    "service_entrance": "115 E 41st St, New York, NY 10017",
+    "avg_delivery_time": " 3-4 min",
+    "delivery_access": " Mon - Fri : 7am - 5pm ",
+    "estimated_time_saved": 3,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/380_lex_ave.png" 
+    ]
+  },
+
+  {
+    "id": 202,
+    "building_name": "101 Park Ave, New York, NY 10017",
+    "main_address": "101 Park Ave, New York, NY 10017",
+    "service_entrance": "122 E 42nd St, New York, NY 10168",
+    "avg_delivery_time": " 3-4 min",
+    "delivery_access": " Mon - Fri : 7am - 5pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/101_park_ave.png" 
+    ]
+  },
+
+  {
+    "id": 202,
+    "building_name": "1114 6th Ave, New York, NY 10110",
+    "main_address": "1114 6th Ave, New York, NY 10110",
+    "service_entrance": "38 W 43rd St, New York, NY 10036",
+    "avg_delivery_time": " 3-4 min",
+    "delivery_access": " Mon - Fri : 7am - 5pm ",
+    "estimated_time_saved": 3,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/1114_6th_ave.png" 
+    ]
   }
-
-
-
-
 
 
 

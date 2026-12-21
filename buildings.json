@@ -2427,17 +2427,18 @@
   },
 
   
-  {
+ {
     "id": 177,
-    "building_name": "888 7th Ave, New York, NY 10106",
-    "main_address": "888 7th Ave, New York, NY 10106",
-    "service_entrance": "207 W 56th St, New York, NY 10106",
-    "avg_delivery_time": " 4-5 min ",
-    "delivery_access":" Mon - Fri: 7am - 6pm",
-    "estimated_time_saved": 1,
-    "last_verified":"2026-11",
+    "building_name": "101 Park Ave, New York, NY 10017",
+    "main_address": "101 Park Ave, New York, NY 10017",
+    "service_entrance": "122 E 42nd St, New York, NY 10168",
+    "avg_delivery_time": " 3-4 min",
+    "delivery_access": " Mon - Fri : 7am - 5pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
     "images": [
-      "Images/781_5th_ave.png" 
+      "Images/101_park_ave.png" 
     ]
   },
 
@@ -2547,13 +2548,13 @@
     "id": 185,
     "building_name": "1100 Park Ave, New York, NY 10128",
     "main_address": "1100 Park Ave, New York, NY 10128",
-    "service_entrance": "4 E 73rd St, New York, NY 10021",
+    "service_entrance": "67 E 89th St, New York, NY 10128",
     "avg_delivery_time": " 1-2 min (Package is taken by staff at the service entrance)",
     "delivery_access": " Mon - Sun: 9am - 5pm",
     "estimated_time_saved": 1,
     "last_verified": "2026-11",
     "images": [
-      "Images/920_5th_ave.png" 
+      "Images/1100_park_ave.png" 
     ]
   },
 
@@ -2794,35 +2795,303 @@
 
   {
     "id": 202,
-    "building_name": "101 Park Ave, New York, NY 10017",
-    "main_address": "101 Park Ave, New York, NY 10017",
-    "service_entrance": "122 E 42nd St, New York, NY 10168",
+    "building_name": "295 Madison Ave, New York, NY 10017",
+    "main_address": "295 Madison Ave, New York, NY 10017",
+    "service_entrance": "45 E 41st St, New York, NY 10017",
     "avg_delivery_time": " 3-4 min",
-    "delivery_access": " Mon - Fri : 7am - 5pm ",
+    "delivery_access": " Mon - Fri : 7am - 8pm ",
     "estimated_time_saved": 2,
     "id_required": true,
     "last_verified": "2026-12",
     "images": [
-      "Images/101_park_ave.png" 
+      "Images/295_mad_ave.png" 
+    ]
+  },
+
+  
+  {
+    "id": 203,
+    "building_name": "285 Madison Ave, New York, NY 10017",
+    "main_address": "285 Madison Ave, New York, NY 10017",
+    "service_entrance": "31 E 40th St, New York, NY 10016",
+    "avg_delivery_time": " 3-4 min",
+    "delivery_access": " Mon - Fri : 7am - 6pm ",
+    "estimated_time_saved": 1,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/285_mad_ave.png" 
     ]
   },
 
   {
-    "id": 202,
-    "building_name": "1114 6th Ave, New York, NY 10110",
-    "main_address": "1114 6th Ave, New York, NY 10110",
-    "service_entrance": "38 W 43rd St, New York, NY 10036",
-    "avg_delivery_time": " 3-4 min",
-    "delivery_access": " Mon - Fri : 7am - 5pm ",
+    "id": 204,
+    "building_name": "275 Madison Ave, New York, NY 10016",
+    "main_address": "275 Madison Ave, New York, NY 10016",
+    "service_entrance": "23 E 40th St, New York, NY 10016",
+    "avg_delivery_time": " 3-4 min ",
+    "delivery_access": " Mon - Fri : 7am - 6pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/275_mad_ave.png" 
+    ]
+  },
+
+  {
+    "id": 205,
+    "building_name": "1112 Park Ave, New York, NY 10128",
+    "main_address": "1112 Park Ave, New York, NY 10128",
+    "service_entrance": "74 E 90th St, New York, NY 10128",
+    "avg_delivery_time": " 3-4 min ",
+    "delivery_access": " Mon - Sat : 6am - 6pm ",
+    "estimated_time_saved": 1,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/1112_park_ave.png" 
+    ]
+  },
+
+  {
+    "id": 206,
+    "building_name": "405 Lexington Ave, New York, NY 10174",
+    "main_address": "405 Lexington Ave, New York, NY 10174",
+    "service_entrance": "132 E 43rd St, New York, NY 10017",
+    "avg_delivery_time": " 3-4 min ",
+    "delivery_access": " Mon - Fri : 7:45am - 4:45pm ",
+    "estimated_time_saved": 1,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/405_lex_ave.png" 
+    ]
+  },
+
+  {
+    "id": 207,
+    "building_name": "11 5th Ave, New York, NY 10003",
+    "main_address": "11 5th Ave, New York, NY 10003",
+    "service_entrance": "3 E 9th St, New York, NY 10003",
+    "avg_delivery_time": " 3-4 min ",
+    "delivery_access": " Mon - Sun : 8am - 9pm ",
+    "estimated_time_saved": 1,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/11_5th_ave.png" 
+    ]
+  },
+
+  {
+    "id": 208,
+    "building_name": "570 Lexington Ave, New York, NY 10022",
+    "main_address": "570 Lexington Ave, New York, NY 10022",
+    "service_entrance": "108 E 51st St, New York, NY 10022",
+    "avg_delivery_time": " 4-6 min ",
+    "delivery_access": " Mon - Fri : 8am - 6pm ",
+    "estimated_time_saved": 1,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/570_lex_ave.png" 
+    ]
+  },
+
+  {
+    "id": 209,
+    "building_name": "560 Lexington Ave, New York, NY 10022",
+    "main_address": "560 Lexington Ave, New York, NY 10022",
+    "service_entrance": "111 E 50th St, New York, NY 10022",
+    "avg_delivery_time": " 4-6 min ",
+    "delivery_access": " Mon - Fri : 8am - 6pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/560_lex_ave.png" 
+    ]
+  },
+
+  {
+    "id": 210,
+    "building_name": "1 Vanderbilt Ave, New York, NY 10017",
+    "main_address": "1 Vanderbilt Ave, New York, NY 10017",
+    "service_entrance": "33 E 43rd St, New York, NY 10017",
+    "avg_delivery_time": " 4-6 min ",
+    "delivery_access": " Mon - Fri : 8am - 6pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/1_vanderbilt_ave.png"
+    ]
+  },
+
+  {
+    "id": 211,
+    "building_name": "666 3rd Ave, New York, NY 10017",
+    "main_address": "666 3rd Ave, New York, NY 10017",
+    "service_entrance": "142 E 43rd St, New York, NY 10017",
+    "avg_delivery_time": " 4-6 min ",
+    "delivery_access": " Mon - Fri : 8am - 6pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/666_3rd_ave.png"
+    ]
+  },
+
+  {
+    "id": 212,
+    "building_name": "420 Lexington Ave, New York, NY 10170",
+    "main_address": "420 Lexington Ave, New York, NY 10170",
+    "service_entrance": "126 Depew Pl, New York, NY 10017",
+    "avg_delivery_time": " 6-8 min ",
+    "delivery_access": " Mon - Fri : 8am - 5:30pm ",
     "estimated_time_saved": 3,
     "id_required": true,
     "last_verified": "2026-12",
     "images": [
-      "Images/1114_6th_ave.png" 
+      "Images/420_lex_ave.png"
+    ]
+  },
+
+  {
+    "id": 213,
+    "building_name": "485 Lexington Ave, New York, NY 10017",
+    "main_address": "485 Lexington Ave, New York, NY 10017",
+    "service_entrance": "140 E 47th St, New York, NY 10017",
+    "avg_delivery_time": " 4-6 min ",
+    "delivery_access": " Mon - Fri : 8am - 5pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/485_lex_ave.png"
+    ]
+  },
+
+   {
+    "id": 214,
+    "building_name": "750 3rd Ave, New York, NY 10017",
+    "main_address": "750 3rd Ave, New York, NY 10017",
+    "service_entrance": "140 E 47th St, New York, NY 10017",
+    "avg_delivery_time": " 4-6 min ",
+    "delivery_access": " Mon - Fri : 8am - 5pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/485_lex_ave.png"
+    ]
+  },
+
+  {
+    "id": 215,
+    "building_name": "711 3rd Ave, New York, NY 10017",
+    "main_address": "711 3rd Ave, New York, NY 10017",
+    "service_entrance": "210 E 45th St, New York, NY 10017",
+    "avg_delivery_time": " 4-6 min ",
+    "delivery_access": " Mon - Fri : 7am - 6pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "instruction": "All food deliveries must be picked up at the lobby",
+    "last_verified": "2026-12",
+    "images": [
+      "Images/711_3rd_ave.png"
+    ]
+  },
+
+  {
+    "id": 216,
+    "building_name": "500 Park Ave, New York, NY 10022",
+    "main_address": "500 Park Ave, New York, NY 10022",
+    "service_entrance": "60 E 59th St, New York, NY 10022",
+    "avg_delivery_time": "1-2 min (Package is taken by staff at the service entrance)",
+    "delivery_access": " 24/7 ",
+    "estimated_time_saved": 2,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/500_park_ave.png"
+    ]
+  },
+
+  {
+    "id": 217,
+    "building_name": "1185 6th Ave, New York, NY 10036",
+    "main_address": "1185 6th Ave, New York, NY 10036",
+    "service_entrance": "109 W 46th St, New York, NY 10036",
+    "avg_delivery_time": " 3-6 min",
+    "delivery_access": " Mon - Fri : 7am - 6pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/1185_6th_ave.png"
+    ]
+  },
+
+   {
+    "id": 218,
+    "building_name": "1 Bryant Pk, New York, NY 10036",
+    "main_address": "1 Bryant Pk, New York, NY 10036",
+    "service_entrance": "110 W 43rd St, New York, NY 10036",
+    "avg_delivery_time": " 3-6 min",
+    "delivery_access": " Mon - Fri : 7am - 6pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/1_bryant_pk.png"
+    ]
+  },
+
+   {
+    "id": 219,
+    "building_name": "151 W 42nd St, New York, NY 10036",
+    "main_address": "151 W 42nd St, New York, NY 10036",
+    "service_entrance": "144 W 43rd St, New York, NY 10036",
+    "avg_delivery_time": " 3-6 min",
+    "delivery_access": " Mon - Fri : 7am - 6pm ",
+    "estimated_time_saved": 2,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/151_w_42nd_st.png"
+    ]
+  },
+
+  {
+    "id": 220,
+    "building_name": "200 Park Ave, New York, NY 10166",
+    "main_address": "200 Park Ave, New York, NY 10166",
+    "service_entrance": "126 Depew Pl, New York, NY 10017",
+    "avg_delivery_time": " 6-8 min ",
+    "delivery_access": " Mon - Fri : 8am - 6pm ",
+    "estimated_time_saved": 3,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/420_lex_ave.png"
+    ]
+  },
+
+   {
+    "id": 221,
+    "building_name": "277 Park Ave, New York, NY 10172",
+    "main_address": "277 Park Ave, New York, NY 10172",
+    "service_entrance": "122 E 47th St, New York, NY 10017",
+    "avg_delivery_time": " 4-8 min ",
+    "delivery_access": " Mon - Fri : 8am - 6pm ",
+    "estimated_time_saved": 3,
+    "id_required": true,
+    "last_verified": "2026-12",
+    "images": [
+      "Images/277_park_ave.png"
     ]
   }
-
-
 
 
 
